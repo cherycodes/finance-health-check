@@ -1,0 +1,1 @@
+import{P as Vr,q as bf}from"./chunk-DIo_YyhY.js";import{kr as xl,vr as v}from"./main-P7BAVRWV.js";var o=class e{store=v(bf);transform(r){return Vr(r,this.store.names())}static ɵfac=function(p){return new(p||e)};static ɵpipe=xl({name:`lineName`,type:e,pure:!1})};export{o as t};
