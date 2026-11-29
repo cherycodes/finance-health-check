@@ -1,0 +1,1 @@
+import{ft as ow}from"./chunk-DS7y73qQ.js";import{kr as xl}from"./main-T64B2LVQ.js";var i=class r{transform(e){return e==null?``:ow(e)}static ɵfac=function(o){return new(o||r)};static ɵpipe=xl({name:`money`,type:r,pure:!0})};export{i as t};
