@@ -1,0 +1,1 @@
+import{P as _f,ct as qr}from"./chunk-B_TUaucK.js";import{Ar as xl,yr as v}from"./main-R5BTO7KY.js";var o=class e{store=v(_f);transform(r){return qr(r,this.store.names())}static ɵfac=function(p){return new(p||e)};static ɵpipe=xl({name:`lineName`,type:e,pure:!1})};export{o as t};

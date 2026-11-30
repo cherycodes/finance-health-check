@@ -1,0 +1,1 @@
+import{B as bw}from"./chunk-B_TUaucK.js";import{Ar as xl}from"./main-R5BTO7KY.js";var i=class r{transform(e){return e==null?``:bw(e)}static ɵfac=function(o){return new(o||r)};static ɵpipe=xl({name:`money`,type:r,pure:!0})};export{i as t};
