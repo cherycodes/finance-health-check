@@ -1,1 +1,0 @@
-import{C as Jr,ft as ah}from"./chunk-D54vEpZk.js";import{jr as xl,xr as v}from"./main-JBYLFDWT.js";var o=class e{store=v(ah);transform(r){return Jr(r,this.store.names())}static ɵfac=function(p){return new(p||e)};static ɵpipe=xl({name:`lineName`,type:e,pure:!1})};export{o as t};
